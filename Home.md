@@ -1,3 +1,5 @@
+[Download](https://github.com/PaulNieuwelaar/globaladvfind/raw/master/GlobalAdvancedFind_1_1_0_0_managed.zip)
+
 This solution adds Advanced Find into the navigation bar next to Global Quick Create.
 
 ![advfind1](https://user-images.githubusercontent.com/14048382/27843498-5e81a0ae-6168-11e7-8b51-a651ddc729d2.png)
@@ -12,5 +14,5 @@ v1.1.0.0
 - When clicked from a view the advanced find window now opens to that view
 - Button flicker when navigating has been reduced
 
-Created by [url:Paul Nieuwelaar|http://paulnieuwelaar.wordpress.com] | [url:@paulnz1|https://twitter.com/paulnz1]
-Sponsored by [url:Magnetism Solutions - Dynamics CRM Specialists|http://www.magnetismsolutions.com]
+Created by [Paul Nieuwelaar](http://paulnieuwelaar.wordpress.com) | [@paulnz1](https://twitter.com/paulnz1)
+Sponsored by [Magnetism Solutions - Dynamics CRM Specialists](http://www.magnetismsolutions.com)
